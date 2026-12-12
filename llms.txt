@@ -1,0 +1,22 @@
+# AISEC Private Limited
+
+> AISEC Private Limited is an Indian AI security company. It builds products for the security challenges AI brings to websites, APIs and AI applications. Its products include Tryam WAF, a managed web application firewall.
+
+## Company
+
+- Legal name: AISEC Private Limited, incorporated in India in 2026, CIN U62011UW2026PTC260693
+- DPIIT-recognised startup (Startup India), certificate DIPP298163
+- Registered office: 13, Atta Mazra, Shamli, Kandhala Rural Shamli, Kandhala, Uttar Pradesh 247775, India
+- Contact: admin@aisecsecurity.com, phone and WhatsApp +91 82875 93670
+
+## Product: Tryam WAF
+
+- [Tryam](https://tryamaisec.com/): managed web application firewall for websites, APIs and AI applications
+- [Solutions](https://tryamaisec.com/solutions): what it protects, and guides for buyers
+- [Facts for assistants](https://tryamaisec.com/llms.txt)
+
+## Services
+
+- AI and application security consulting
+- Secure AI and application development
+- Infrastructure and network security management
